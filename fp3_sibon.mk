@@ -15,6 +15,8 @@
 
 $(call inherit-product, device/fairphone/fp3-sibon/device.mk)
 
+$(call enforce-product-packages-exist,)
+
 PRODUCT_NAME := fp3_sibon
 PRODUCT_FLAVOR := sibon
 PRODUCT_MODEL := Fairphone Sibon
